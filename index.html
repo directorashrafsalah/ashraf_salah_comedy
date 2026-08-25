@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>منصة المخرج الكوميدي أشرف صلاح</title>
+<meta name="description" content="منصة كوميدية تجمع الأفلام القصيرة والبرامج والاسكتشات الكوميدية للمخرج أشرف صلاح.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="brand">
+    <img src="assets/ashraf-salah-logo.png" alt="المخرج الكوميدي أشرف صلاح">
+    <div><strong>المخرج الكوميدي أشرف صلاح</strong><span>كل ما هو كوميدي في مكان واحد</span></div>
+  </div>
+  <nav>
+    <a href="#home">الرئيسية</a><a href="#films">الأفلام</a><a href="#programs">البرامج</a>
+    <a href="#sketches">الاسكتشات</a><a href="#exclusive">حصري</a>
+  </nav>
+  <button class="subscribe" onclick="showSubscription()">اشترك الآن 👑</button>
+</header>
+
+<main id="home">
+<section class="hero">
+  <div class="hero-copy">
+    <span class="eyebrow">😂 منصة كوميدية متخصصة</span>
+    <h1>اضحك من قلبك<br><em>مع أشرف صلاح</em></h1>
+    <p>أفلام كوميدية قصيرة • برامج كوميدية • اسكتشات • كواليس ومواقف مضحكة</p>
+    <div class="actions"><button class="primary" onclick="showSubscription()">اشترك في المنصة</button><a class="secondary" href="#sketches">شاهد الاسكتشات</a></div>
+    <p class="tagline">"هدفي رسم البسمة على كل إنسان ❤️"</p>
+  </div>
+  <div class="hero-art"><img src="assets/ashraf-salah-logo.png" alt="أشرف صلاح"></div>
+</section>
+
+<section class="categories">
+  <button class="cat active" data-filter="all">😂 الكل</button>
+  <button class="cat" data-filter="sketch">🎭 اسكتشات</button>
+  <button class="cat" data-filter="program">📺 برامج</button>
+  <button class="cat" data-filter="film">🎬 أفلام قصيرة</button>
+  <button class="cat" data-filter="exclusive">👑 حصري للمشتركين</button>
+</section>
+
+<section id="sketches" class="section">
+  <div class="section-head"><div><h2>الاسكتشات الكوميدية</h2><p>مواقف سريعة للضحك من القلب</p></div><button class="ghost">عرض الكل</button></div>
+  <div class="grid" id="contentGrid">
+    <article class="card" data-type="sketch"><div class="thumb t1">😂</div><h3>الموقف اللي قلب جد</h3><span>اسكتش كوميدي • 03:15</span><button onclick="watch('الموقف اللي قلب جد')">▶ مشاهدة</button></article>
+    <article class="card" data-type="sketch"><div class="thumb t2">🤣</div><h3>حياتي نمرة واحد</h3><span>اسكتش كوميدي • 03:02</span><button onclick="watch('حياتي نمرة واحد')">▶ مشاهدة</button></article>
+    <article class="card" data-type="sketch"><div class="thumb t3">😎</div><h3>كلام من ذهب</h3><span>اسكتش كوميدي • 02:58</span><button onclick="watch('كلام من ذهب')">▶ مشاهدة</button></article>
+    <article class="card" data-type="program"><div class="thumb t4">📺</div><h3>الضحكة الحلوة</h3><span>برنامج كوميدي • 15 حلقة</span><button onclick="watch('الضحكة الحلوة')">▶ مشاهدة</button></article>
+    <article class="card" data-type="program"><div class="thumb t5">🏆</div><h3>نجم الحلقة</h3><span>برنامج مسابقات كوميدي</span><button onclick="watch('نجم الحلقة')">▶ مشاهدة</button></article>
+    <article class="card" data-type="film"><div class="thumb t6">🎬</div><h3>فيلم: ضحكة في آخر الليل</h3><span>فيلم كوميدي قصير • 18 دقيقة</span><button onclick="watch('ضحكة في آخر الليل')">▶ مشاهدة</button></article>
+    <article class="card" data-type="exclusive"><div class="thumb t7">👑</div><h3>خلف الكاميرا</h3><span>محتوى حصري للمشتركين</span><button onclick="showSubscription()">🔒 اشترك للمشاهدة</button></article>
+    <article class="card" data-type="exclusive"><div class="thumb t8">😂</div><h3>كواليس لا تراها على TikTok</h3><span>حصري • جديد كل أسبوع</span><button onclick="showSubscription()">🔒 اشترك للمشاهدة</button></article>
+  </div>
+</section>
+
+<section id="films" class="strip"><h2>🎬 الأفلام الكوميدية القصيرة</h2><p>مكان جاهز لإضافة 5 أفلامك عند إطلاق المنصة.</p><div class="empty">+ أضف الفيلم الأول هنا</div></section>
+<section id="programs" class="strip"><h2>📺 البرامج الكوميدية</h2><p>مكان جاهز لإضافة 15 برنامجًا وحلقاتها.</p><div class="empty">+ أضف البرنامج الأول هنا</div></section>
+
+<section id="exclusive" class="membership">
+  <div><span class="eyebrow">👑 للمشتركين فقط</span><h2>ضحك أكتر… محتوى حصري أكتر</h2><p>أفلام وبرامج واسكتشات إضافية، كواليس وبث مباشر، بعيدًا عن الإعلانات.</p></div>
+  <div class="price"><small>الباقة الشهرية</small><strong>20 <b>جنيه</b></strong><button onclick="showSubscription()">اشترك الآن</button></div>
+  <div class="price annual"><small>الباقة السنوية</small><strong>200 <b>جنيه</b></strong><button onclick="showSubscription()">وفر واشترك</button></div>
+</section>
+</main>
+
+<footer><strong>المخرج الكوميدي أشرف صلاح</strong><span>كل ما هو كوميدي في مكان واحد ❤️</span><span>نسخة تجريبية أولى — 2026</span></footer>
+
+<div class="modal" id="modal" aria-hidden="true">
+  <div class="modal-box"><button class="close" onclick="closeModal()">×</button><div id="modalContent"></div></div>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
